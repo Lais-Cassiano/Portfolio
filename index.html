@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-nav">
+        <a href="#">Portfolio</a>
+      </div>
+      <div class="navigation">
+        <ul class="nav-bar">
+          <input type="checkbox" id="check" />
+          <span class="menu">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#projects">Projetos</a></li>
+            <li><a href="#contact">Contato</a></li>
+
+            <label for="check" class="close-menu"
+              ><i class="bx bx-x-circle"></i
+            ></label>
+          </span>
+          <label for="check" class="open-menu"
+            ><i class="bx bx-menu"></i
+          ></label>
+        </ul>
+      </div>
+    </header>
+
+    <section id="home" class="home">
+      <div class="section_container">
+        <div class="content">
+          <div class="name">Lais Scarmagnan</div>
+          <h2 class="title">
+            UX/UI Designer <span class="wrap"></span>
+          </h2>
+          <p class="resume">
+            Estudante de Análise e Desenvolvimento de Sistemas com foco em
+            UX/UI Design e Front-end Development. Experiência acadêmica e prática com HTML, CSS, JavaScript, Python e Java,
+            além de prototipação, wireframes e UI Design no Figma. Possuo inglês avançado, capacidade
+            analítica e boa combinação entre visão técnica e senso estético. Busco oportunidades como
+            Estagiária ou Júnior em UX/UI Design ou Front-end, contribuindo com desenvolvimento web,
+            prototipação e criação de interfaces centradas no usuário.
+          </p>
+          <div class="action-btn">
+            <a
+              href="misc/Curriculo- Lais S Cassiano.pdf"
+              download="Curriculo-Lais Cassiano"
+              ><button class="cv-btn">
+                Baixar Curriculo <i class="bx bx-file"></i></button
+            ></a>
+          </div>
+          <div class="social-links">
+            <div class="icon">
+              <a
+                href="https://www.linkedin.com/in/lais-scarmagnan-cassiano/"
+                target="_blank"
+                ><i class="bx bxl-linkedin-square"></i
+            ></a>
+            </div>
+            <div class="icon">
+              <a
+                href="https://github.com/Lais-Cassiano"
+                target="_blank"
+                ><i class="bx bxl-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="profile-pic">
+          <img src="images/profile-pic.jpg" alt="Profile Pic" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="section-title">
+        <h2>Sobre mim</h2>
+      </div>
+      <div class="section_container2">
+        <div class="introduction">
+          <div class="introduction-title">
+            <h2>Introdução</h2>
+          </div>
+          <p class="introduction-p">
+            Atualmente cursando Análise e Desenvolvimento de Sistemas pela Universidade FECAF e com previsão de formação em Dezembro de 2026, também formada em Engenharia de Produção pela Universidade São Judas Tadeu.
+          </p>
+        </div>
+        <div class="skills">
+          <div class="skill-box">
+            <div class="skills-header">
+              <h2>Front-end</h2>
+            </div>
+            <div class="skills-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span class="span">JavaScript</span>
+              <span class="span">GitHub</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <div class="skills-header">
+              <h2>UX/UI</h2>
+            </div>
+            <div class="skills-list">
+              <span>Figma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="section-title">
+        <h2>Projetos</h2>
+      </div>
+      <div class="section_container3">
+        <div class="container1">
+          <a href="https://lais-cassiano.github.io/Universidade/" target="_blank">
+            <button class="site-btn">
+              <i class="bx bx-briefcase-alt-2"></i>
+              <h2>Universidade</h2>
+              <p>Saiba mais</p>
+            </button>
+          </a>
+        </div>
+        <div class="container-info">
+          <p>
+            Projeto de um site universitário, com interface intuitiva, responsiva e funcional. Aplicando princípios de design centrado no usuário, organizei informações, criei hierarquia visual e contraste adequado. HTML, CSS e JavaScript foram utilizados para transformar o design em uma interface interativa, incluindo recursos como Dark Mode.
+          </p>
+        </div>
+        <div class="container1">
+          <a
+            href="https://lais-cassiano.github.io/CarDealership/"
+            target="_blank"
+          >
+            <button class="site-btn">
+              <i class="bx bx-car"></i>
+              <h2>Car Dealership</h2>
+              <p>Saiba mais</p>
+            </button>
+          </a>
+        </div>
+        <div class="container-info">
+          <p>
+            Projeto de um site de automóveis com foco em oferecer uma interface clara e organizada para a visualização de veículos. Foram aplicados princípios de design centrado no usuário e recursos interativos, como swiper, para melhorar a navegação. HTML, CSS e JavaScript foram utilizados para transformar o design em uma página funcional e responsiva.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="section-title">
+        <h2>Entre em contato</h2>
+      </div>
+      <div class="container-contact">
+        <div class="contact-title">
+          <h2>Meus Contatos</h2>
+        </div>
+        <div class="contact1">
+          <p><i class="bx bxs-envelope"></i> Email: lais.scarmagnan@gmail.com</p>
+          <p><i class="bx bxs-phone-call"></i> Telefone: 11 98411-2149</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-title">
+        <h2>Lais Scarmagnan</h2>
+      </div>
+      <div class="footer-links">
+        <a
+          href="https://github.com/Lais-Cassiano"
+          target="_blank"
+          ><i class="bx bxl-github"></i></a>
+        <a
+          href="https://www.linkedin.com/in/lais-scarmagnan-cassiano/"
+          target="_blank"
+          ><i class="bx bxl-linkedin-square"></i
+        ></a>
+      </div>
+      <div class="footer-copy">
+        <p>
+          Copyright &copy; Lais Scarmagnan -
+          <script>
+            document.write(new Date().getFullYear());
+          </script>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
